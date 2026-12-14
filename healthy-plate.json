@@ -1,0 +1,209 @@
+{
+  "id": "healthy-plate",
+  "title": "Healthy Plate",
+  "badgeName": "Healthy Plate",
+  "subject": "English",
+  "gradeLevel": "Grades 1–2",
+  "subtitle": "",
+  "categories": [
+    {
+      "id": "cat_fruit",
+      "name": "Fruit",
+      "zh": "水果",
+      "singularPhrase": "a fruit",
+      "pluralPhrase": "fruits"
+    },
+    {
+      "id": "cat_veg",
+      "name": "Vegetable",
+      "zh": "蔬菜",
+      "singularPhrase": "a vegetable",
+      "pluralPhrase": "vegetables"
+    },
+    {
+      "id": "cat_grain",
+      "name": "Grain",
+      "zh": "全穀雜糧",
+      "singularPhrase": "a grain food",
+      "pluralPhrase": "grain foods"
+    },
+    {
+      "id": "cat_protein",
+      "name": "Protein",
+      "zh": "豆魚蛋肉",
+      "singularPhrase": "a protein food",
+      "pluralPhrase": "protein foods"
+    }
+  ],
+  "patterns": {
+    "stage1": {
+      "title": "Market",
+      "questionSingular": "What {beVerb} {subject}?",
+      "questionPlural": "What {beVerb} {subject}?",
+      "answerSingular": "{word}",
+      "answerPlural": "{word}"
+    },
+    "stage2": {
+      "title": "Workshop",
+      "questionSingular": "What {beVerb} {subject}?",
+      "questionPlural": "What {beVerb} {subject}?",
+      "answerSingular": "{Subject} {beVerb} {nounPhrase}.",
+      "answerPlural": "{Subject} {beVerb} {nounPhrase}."
+    },
+    "stage3": {
+      "title": "Detective",
+      "questionSingular": "{BeVerb} {subject} {categoryPhrase}?",
+      "questionPlural": "{BeVerb} {subject} {categoryPhrase}?",
+      "yesAnswerSingular": "Yes, it is.",
+      "noAnswerSingular": "No, it is not.",
+      "yesAnswerPlural": "Yes, they are.",
+      "noAnswerPlural": "No, they are not.",
+      "validationRule": "autoCategory"
+    },
+    "stage4": {
+      "title": "Café",
+      "questionSingular": "What would you like?",
+      "questionPlural": "What do you want?",
+      "answerSingular": "I would like {preferencePhrase}.",
+      "answerPlural": "I want {preferencePhrase}."
+    }
+  },
+  "vocabulary": [
+    {
+      "id": "v_apple",
+      "word": "apple",
+      "zh": "蘋果",
+      "categoryId": "cat_fruit",
+      "number": "singular",
+      "countable": true,
+      "pluralWord": "apples",
+      "identificationPhrase": "an apple",
+      "preferencePhrase": "an apple",
+      "pronunciationText": "",
+      "enabled": true,
+      "media": {
+        "type": "default",
+        "artKey": "apple"
+      }
+    },
+    {
+      "id": "v_banana",
+      "word": "banana",
+      "zh": "香蕉",
+      "categoryId": "cat_fruit",
+      "number": "singular",
+      "countable": true,
+      "pluralWord": "bananas",
+      "identificationPhrase": "a banana",
+      "preferencePhrase": "a banana",
+      "pronunciationText": "",
+      "enabled": true,
+      "media": {
+        "type": "default",
+        "artKey": "banana"
+      }
+    },
+    {
+      "id": "v_broccoli",
+      "word": "broccoli",
+      "zh": "花椰菜",
+      "categoryId": "cat_veg",
+      "number": "singular",
+      "countable": false,
+      "pluralWord": "broccoli",
+      "identificationPhrase": "broccoli",
+      "preferencePhrase": "broccoli",
+      "pronunciationText": "",
+      "enabled": true,
+      "media": {
+        "type": "default",
+        "artKey": "broccoli"
+      }
+    },
+    {
+      "id": "v_carrot",
+      "word": "carrot",
+      "zh": "胡蘿蔔",
+      "categoryId": "cat_veg",
+      "number": "singular",
+      "countable": true,
+      "pluralWord": "carrots",
+      "identificationPhrase": "a carrot",
+      "preferencePhrase": "a carrot",
+      "pronunciationText": "",
+      "enabled": true,
+      "media": {
+        "type": "default",
+        "artKey": "carrot"
+      }
+    },
+    {
+      "id": "v_rice",
+      "word": "rice",
+      "zh": "米飯",
+      "categoryId": "cat_grain",
+      "number": "singular",
+      "countable": false,
+      "pluralWord": "rice",
+      "identificationPhrase": "rice",
+      "preferencePhrase": "rice",
+      "pronunciationText": "",
+      "enabled": true,
+      "media": {
+        "type": "default",
+        "artKey": "rice"
+      }
+    },
+    {
+      "id": "v_bread",
+      "word": "bread",
+      "zh": "麵包",
+      "categoryId": "cat_grain",
+      "number": "singular",
+      "countable": false,
+      "pluralWord": "bread",
+      "identificationPhrase": "bread",
+      "preferencePhrase": "bread",
+      "pronunciationText": "",
+      "enabled": true,
+      "media": {
+        "type": "default",
+        "artKey": "bread"
+      }
+    },
+    {
+      "id": "v_egg",
+      "word": "egg",
+      "zh": "雞蛋",
+      "categoryId": "cat_protein",
+      "number": "singular",
+      "countable": true,
+      "pluralWord": "eggs",
+      "identificationPhrase": "an egg",
+      "preferencePhrase": "an egg",
+      "pronunciationText": "",
+      "enabled": true,
+      "media": {
+        "type": "default",
+        "artKey": "egg"
+      }
+    },
+    {
+      "id": "v_fish",
+      "word": "fish",
+      "zh": "魚肉",
+      "categoryId": "cat_protein",
+      "number": "singular",
+      "countable": false,
+      "pluralWord": "fish",
+      "identificationPhrase": "fish",
+      "preferencePhrase": "fish",
+      "pronunciationText": "",
+      "enabled": true,
+      "media": {
+        "type": "default",
+        "artKey": "fish"
+      }
+    }
+  ]
+}
