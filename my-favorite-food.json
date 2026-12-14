@@ -1,0 +1,210 @@
+{
+  "id": "my-favorite-food",
+  "title": "My Favorite Food",
+  "badgeName": "My Favorite Food",
+  "subject": "English",
+  "gradeLevel": "Grade 1",
+  "subtitle": "我最喜歡的食物",
+  "categories": [
+    {
+      "id": "main",
+      "name": "Main dish",
+      "zh": "主餐",
+      "singularPhrase": "a main dish",
+      "pluralPhrase": "main dishes"
+    },
+    {
+      "id": "sweet",
+      "name": "Sweet treat",
+      "zh": "甜點",
+      "singularPhrase": "a sweet treat",
+      "pluralPhrase": "sweet treats"
+    },
+    {
+      "id": "fruit",
+      "name": "Fruit",
+      "zh": "水果",
+      "singularPhrase": "a fruit",
+      "pluralPhrase": "fruits"
+    }
+  ],
+  "patterns": {
+    "stage1": {
+      "title": "Market",
+      "questionSingular": "What {beVerb} {subject}?",
+      "questionPlural": "What {beVerb} {subject}?",
+      "answerSingular": "{word}",
+      "answerPlural": "{word}"
+    },
+    "stage2": {
+      "title": "Workshop",
+      "questionSingular": "What do you like?",
+      "questionPlural": "What do you like?",
+      "answerSingular": "I like {preferencePhrase}.",
+      "answerPlural": "I like {preferencePhrase}."
+    },
+    "stage3": {
+      "title": "Detective",
+      "questionSingular": "Do you like {preferencePhrase}?",
+      "questionPlural": "Do you like {preferencePhrase}?",
+      "yesAnswerSingular": "Yes, I do!",
+      "noAnswerSingular": "No, I don't.",
+      "yesAnswerPlural": "Yes, I do!",
+      "noAnswerPlural": "No, I don't.",
+      "validationRule": "either"
+    },
+    "stage4": {
+      "title": "Café",
+      "questionSingular": "What don't you like?",
+      "questionPlural": "What don't you like?",
+      "answerSingular": "I don't like {preferencePhrase}.",
+      "answerPlural": "I don't like {preferencePhrase}."
+    }
+  },
+  "vocabulary": [
+    {
+      "id": "v_burger",
+      "word": "burger",
+      "zh": "漢堡",
+      "pluralWord": "burgers",
+      "preferencePhrase": "burgers",
+      "identificationPhrase": "a burger",
+      "number": "singular",
+      "countable": true,
+      "categoryId": "main",
+      "enabled": true,
+      "pronunciationText": "burger",
+      "media": {
+        "type": "dataUrl",
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgMzYwIDMwMCI+PGVsbGlwc2UgY3g9IjE4MCIgY3k9IjI2MSIgcng9IjEyMCIgcnk9IjEzIiBmaWxsPSIjNTQzMzI1IiBvcGFjaXR5PSIuMTMiLz48ZyBzdHJva2U9IiM1MTJlMjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSI2Ij48cmVjdCBmaWxsPSIjZjVhMzNhIiB4PSI0OCIgeT0iMTg0IiB3aWR0aD0iMjY0IiBoZWlnaHQ9IjcxIiByeD0iMzQiLz48cmVjdCBmaWxsPSIjOGY0NTI3IiB4PSIzOSIgeT0iMTU5IiB3aWR0aD0iMjgyIiBoZWlnaHQ9IjU2IiByeD0iMjciLz48cGF0aCBmaWxsPSIjZmZkYjNlIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik00NCAxNjNMMjM0IDE5NUwzMTEgMTU1TDE2NCAxMzJaIi8+PHJlY3QgZmlsbD0iI2VmNTc0MCIgeD0iNTIiIHk9IjEyNCIgd2lkdGg9IjI1NSIgaGVpZ2h0PSI0MCIgcng9IjE4Ii8+PHBhdGggZmlsbD0iIzg3Yzg0MiIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNDUgMTEzUTUgMTQ3IDUyIDE1MVE3MiAxNzUgMTAwIDE1MVExNDUgMTg2IDE3MSAxNDdRMjIxIDE3NyAyNDEgMTQ4UTI2OCAxNzMgMjkwIDE0OVEzNDkgMTU3IDMxMyAxMTBaIi8+PHBhdGggZmlsbD0iI2Y1YTMzYSIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNDYgMTI1QzQ4IDUgMzExIDUgMzE0IDEyNVEzMTQgMTM2IDI5MyAxMzZINjdRNDQgMTM2IDQ2IDEyNVoiLz48ZyBzdHJva2U9Im5vbmUiPjxlbGxpcHNlIGZpbGw9IiNmZmYxYzIiIGN4PSI5OCIgY3k9Ijg4IiByeD0iOCIgcnk9IjQiLz48ZWxsaXBzZSBmaWxsPSIjZmZmMWMyIiBjeD0iMTU1IiBjeT0iNjciIHJ4PSI4IiByeT0iNCIvPjxlbGxpcHNlIGZpbGw9IiNmZmYxYzIiIGN4PSIxOTkiIGN5PSI5NCIgcng9IjgiIHJ5PSI0Ii8+PGVsbGlwc2UgZmlsbD0iI2ZmZjFjMiIgY3g9IjIzNSIgY3k9Ijc3IiByeD0iOCIgcnk9IjQiLz48ZWxsaXBzZSBmaWxsPSIjZmZmMWMyIiBjeD0iMjY5IiBjeT0iMTA4IiByeD0iOCIgcnk9IjQiLz48ZWxsaXBzZSBmaWxsPSIjZmZmMWMyIiBjeD0iMTM5IiBjeT0iMTExIiByeD0iOCIgcnk9IjQiLz48L2c+PC9nPjwvc3ZnPg==",
+        "artKey": "burger"
+      }
+    },
+    {
+      "id": "v_sandwich",
+      "word": "sandwich",
+      "zh": "三明治",
+      "pluralWord": "sandwiches",
+      "preferencePhrase": "sandwiches",
+      "identificationPhrase": "a sandwich",
+      "number": "singular",
+      "countable": true,
+      "categoryId": "main",
+      "enabled": true,
+      "pronunciationText": "sandwich",
+      "media": {
+        "type": "dataUrl",
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgMzYwIDMwMCI+PGVsbGlwc2UgY3g9IjE4MCIgY3k9IjI2MSIgcng9IjEyMCIgcnk9IjEzIiBmaWxsPSIjNTQzMzI1IiBvcGFjaXR5PSIuMTMiLz48ZyBzdHJva2U9IiM1MTJlMjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSI2Ij48cGF0aCBmaWxsPSIjZjVhMzNhIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0zMSAxNzBMMjM3IDEyOUwzMzAgMTczVjIwNUwxMjggMjY0TDMxIDIwOVoiLz48cGF0aCBmaWxsPSIjZmY4ZDgzIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0zOCAxNjFMMjM1IDEwM0wzMjkgMTUxTDMyNiAxODFMMTI2IDIzN0wzNyAxODZaIi8+PHBhdGggZmlsbD0iI2ZmZGM0NCIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNDEgMTMzTDI2NyAxMDRMMzMzIDE1MkwxNDAgMjIwTDM1IDE3MFoiLz48cGF0aCBmaWxsPSIjODdjODQyIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0zNyAxMTFRNiAxNTUgNjAgMTU5UTcxIDE4OCA5OCAxNzNRMTIzIDIyMCAxNTYgMTgzUTE5NiAyMDIgMjIwIDE2MlEyNTcgMTgxIDI3NiAxNDlRMzQxIDE2MiAzMjUgMTIwWiIvPjxwYXRoIGZpbGw9IiNkODg3MzUiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTI5IDg2TDEyNiAxMjhMMzMxIDkxVjEyNkwxMjUgMTgyTDI5IDEyNVoiLz48cGF0aCBmaWxsPSIjZmZmMWMyIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0yOSA4NkwyMjkgMzNMMzMxIDkxTDEyNSAxNDZaIi8+PGcgc3Ryb2tlPSJub25lIj48ZWxsaXBzZSBmaWxsPSIjZWRjMzhhIiBjeD0iMTY4IiBjeT0iOTMiIHJ4PSI4IiByeT0iNSIvPjxlbGxpcHNlIGZpbGw9IiNlZGMzOGEiIGN4PSIyMDIiIGN5PSI3NCIgcng9IjYiIHJ5PSI0Ii8+PC9nPjwvZz48L3N2Zz4=",
+        "artKey": "sandwich"
+      }
+    },
+    {
+      "id": "v_cookie",
+      "word": "cookie",
+      "zh": "餅乾",
+      "pluralWord": "cookies",
+      "preferencePhrase": "cookies",
+      "identificationPhrase": "a cookie",
+      "number": "singular",
+      "countable": true,
+      "categoryId": "sweet",
+      "enabled": true,
+      "pronunciationText": "cookie",
+      "media": {
+        "type": "dataUrl",
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgMzYwIDMwMCI+PGVsbGlwc2UgY3g9IjE4MCIgY3k9IjI2MSIgcng9IjEyMCIgcnk9IjEzIiBmaWxsPSIjNTQzMzI1IiBvcGFjaXR5PSIuMTMiLz48ZyBzdHJva2U9IiM1MTJlMjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSI2Ij48ZWxsaXBzZSBmaWxsPSIjYzM3MzM0IiBjeD0iMTgwIiBjeT0iMTUxIiByeD0iMTE5IiByeT0iMTEzIi8+PGVsbGlwc2UgZmlsbD0iI2Y0Yjg1YyIgY3g9IjE4MCIgY3k9IjE0MiIgcng9IjExNyIgcnk9IjEwOSIvPjxlbGxpcHNlIGZpbGw9IiM3ZTQxMzAiIGN4PSIxMTUiIGN5PSI5OSIgcng9IjEyIiByeT0iMTAiLz48ZWxsaXBzZSBmaWxsPSIjN2U0MTMwIiBjeD0iMTc5IiBjeT0iNzEiIHJ4PSIxMiIgcnk9IjEwIi8+PGVsbGlwc2UgZmlsbD0iIzdlNDEzMCIgY3g9IjIzOCIgY3k9IjEwMiIgcng9IjEyIiByeT0iMTAiLz48ZWxsaXBzZSBmaWxsPSIjN2U0MTMwIiBjeD0iMTY0IiBjeT0iMTQwIiByeD0iMTIiIHJ5PSIxMCIvPjxlbGxpcHNlIGZpbGw9IiM3ZTQxMzAiIGN4PSIyMjQiIGN5PSIxNjgiIHJ4PSIxMiIgcnk9IjEwIi8+PGVsbGlwc2UgZmlsbD0iIzdlNDEzMCIgY3g9IjExMSIgY3k9IjE3OCIgcng9IjEyIiByeT0iMTAiLz48ZWxsaXBzZSBmaWxsPSIjN2U0MTMwIiBjeD0iMTc3IiBjeT0iMjE1IiByeD0iMTIiIHJ5PSIxMCIvPjxnIHN0cm9rZT0ibm9uZSI+PGVsbGlwc2UgZmlsbD0iI2NkODAzOCIgY3g9IjE0NyIgY3k9Ijc1IiByeD0iNSIgcnk9IjUiLz48ZWxsaXBzZSBmaWxsPSIjY2Q4MDM4IiBjeD0iMjU2IiBjeT0iMTM4IiByeD0iNSIgcnk9IjUiLz48ZWxsaXBzZSBmaWxsPSIjY2Q4MDM4IiBjeD0iMjAxIiBjeT0iMTExIiByeD0iNSIgcnk9IjUiLz48ZWxsaXBzZSBmaWxsPSIjY2Q4MDM4IiBjeD0iOTUiIGN5PSIxMzciIHJ4PSI1IiByeT0iNSIvPjxlbGxpcHNlIGZpbGw9IiNjZDgwMzgiIGN4PSIxOTkiIGN5PSIxODciIHJ4PSI1IiByeT0iNSIvPjxlbGxpcHNlIGZpbGw9IiNjZDgwMzgiIGN4PSIxNDMiIGN5PSIyMDMiIHJ4PSI1IiByeT0iNSIvPjxlbGxpcHNlIGZpbGw9IiNjZDgwMzgiIGN4PSIyNDkiIGN5PSIxOTIiIHJ4PSI1IiByeT0iNSIvPjwvZz48L2c+PC9zdmc+",
+        "artKey": "cookie"
+      }
+    },
+    {
+      "id": "v_donut",
+      "word": "donut",
+      "zh": "甜甜圈",
+      "pluralWord": "donuts",
+      "preferencePhrase": "donuts",
+      "identificationPhrase": "a donut",
+      "number": "singular",
+      "countable": true,
+      "categoryId": "sweet",
+      "enabled": true,
+      "pronunciationText": "donut",
+      "media": {
+        "type": "dataUrl",
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgMzYwIDMwMCI+PGVsbGlwc2UgY3g9IjE4MCIgY3k9IjI2MSIgcng9IjEyMCIgcnk9IjEzIiBmaWxsPSIjNTQzMzI1IiBvcGFjaXR5PSIuMTMiLz48ZyBzdHJva2U9IiM1MTJlMjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSI2Ij48cGF0aCBmaWxsPSIjZjVhMzNhIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik00OSAxNTBhMTMxIDExMSAwIDEgMCAyNjIgMGExMzEgMTExIDAgMSAwIC0yNjIgMFpNMTQyIDEzOWEzOCAzMCAwIDEgMCA3NiAwYTM4IDMwIDAgMSAwIC03NiAwWiIvPjxwYXRoIGZpbGw9IiNmZjhkYjEiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTQ5IDE0M0M0OSAxIDMxMSAxIDMxMSAxNDNRMjg4IDEzNiAyODIgMTcxUTI3MCAyMDcgMjQzIDE4OVEyMTkgMTcyIDIwNSAyMTFRMTg0IDI0NSAxNTkgMjA4UTE0OCAxNzkgMTE4IDE5NlE4NSAyMTEgODEgMTcxUTc4IDE0OCA0OSAxNDNaTTE0MiAxMzlhMzggMzAgMCAxIDAgNzYgMGEzOCAzMCAwIDEgMCAtNzYgMFoiLz48cGF0aCBzdHJva2U9IiNmZmYxYzIiIHN0cm9rZS13aWR0aD0iOSIgZD0iTTkyIDExNGwxNCA5Ii8+PHBhdGggc3Ryb2tlPSIjMzhhYWJkIiBzdHJva2Utd2lkdGg9IjkiIGQ9Ik0xMzkgNzRsMTQgLTUiLz48cGF0aCBzdHJva2U9IiNmZmYxYzIiIHN0cm9rZS13aWR0aD0iOSIgZD0iTTE4NSA3MGwxNCAxMCIvPjxwYXRoIHN0cm9rZT0iI2EzM2U2NSIgc3Ryb2tlLXdpZHRoPSI5IiBkPSJNMjQwIDEwN2wxNCAtOSIvPjxwYXRoIHN0cm9rZT0iI2ZmZjFjMiIgc3Ryb2tlLXdpZHRoPSI5IiBkPSJNMjQ3IDE1MWwxNCA5Ii8+PHBhdGggc3Ryb2tlPSIjMzBiOWFmIiBzdHJva2Utd2lkdGg9IjkiIGQ9Ik0xMDUgMTYwbDE0IC04Ii8+PHBhdGggc3Ryb2tlPSIjZmZmMzZiIiBzdHJva2Utd2lkdGg9IjkiIGQ9Ik0xNzUgMTg3bDE0IDciLz48L2c+PC9zdmc+",
+        "artKey": "donut"
+      }
+    },
+    {
+      "id": "v_soup",
+      "word": "soup",
+      "zh": "湯",
+      "pluralWord": "soup",
+      "preferencePhrase": "soup",
+      "identificationPhrase": "soup",
+      "number": "singular",
+      "countable": false,
+      "categoryId": "main",
+      "enabled": true,
+      "pronunciationText": "soup",
+      "media": {
+        "type": "dataUrl",
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgMzYwIDMwMCI+PGVsbGlwc2UgY3g9IjE4MCIgY3k9IjI2MSIgcng9IjEyMCIgcnk9IjEzIiBmaWxsPSIjNTQzMzI1IiBvcGFjaXR5PSIuMTMiLz48ZyBzdHJva2U9IiM1MTJlMjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSI2Ij48cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiM5OGFlYjQiIHN0cm9rZS13aWR0aD0iOSIgZD0iTTEyNSA3N3EtMTMgLTEyIDAgLTMxTTE4MCA2N3EtMTUgLTEzIDAgLTQwTTIzNSA3N3EtMTMgLTEyIDAgLTMxIi8+PHBhdGggZmlsbD0iIzVkYmFjYSIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNNDkgMTMzUTY1IDI1OSAxODAgMjU5UTI5NSAyNTkgMzExIDEzM1oiLz48ZWxsaXBzZSBmaWxsPSIjZmZmZGVlIiBjeD0iMTgwIiBjeT0iMTMzIiByeD0iMTMzIiByeT0iNDgiLz48ZWxsaXBzZSBmaWxsPSIjZmZiYjQ2IiBjeD0iMTgwIiBjeT0iMTQxIiByeD0iMTE2IiByeT0iMzQiLz48ZyBzdHJva2U9Im5vbmUiPjxyZWN0IGZpbGw9IiNlZjU3NDAiIHg9IjEwMiIgeT0iMTI3IiB3aWR0aD0iMzQiIGhlaWdodD0iMTkiIHJ4PSI1Ii8+PGVsbGlwc2UgZmlsbD0iIzg3Yzg0MiIgY3g9IjE2NCIgY3k9IjE1MCIgcng9IjE5IiByeT0iOCIvPjxyZWN0IGZpbGw9IiNlZjU3NDAiIHg9IjIwOCIgeT0iMTQwIiB3aWR0aD0iMjciIGhlaWdodD0iMTgiIHJ4PSI0Ii8+PGVsbGlwc2UgZmlsbD0iIzQ3OTU0NyIgY3g9IjE5NiIgY3k9IjEyMyIgcng9IjE1IiByeT0iNiIvPjxlbGxpcHNlIGZpbGw9IiNmZmYxYzIiIGN4PSIyNTQiIGN5PSIxMzEiIHJ4PSIxMiIgcnk9IjYiLz48ZWxsaXBzZSBmaWxsPSIjZmZmMWMyIiBjeD0iMTIyIiBjeT0iMTU1IiByeD0iMTAiIHJ5PSI1Ii8+PC9nPjwvZz48L3N2Zz4=",
+        "artKey": "soup"
+      }
+    },
+    {
+      "id": "v_dumpling",
+      "word": "dumpling",
+      "zh": "水餃",
+      "pluralWord": "dumplings",
+      "preferencePhrase": "dumplings",
+      "identificationPhrase": "a dumpling",
+      "number": "singular",
+      "countable": true,
+      "categoryId": "main",
+      "enabled": true,
+      "pronunciationText": "dumpling",
+      "media": {
+        "type": "dataUrl",
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgMzYwIDMwMCI+PGVsbGlwc2UgY3g9IjE4MCIgY3k9IjI2MSIgcng9IjEyMCIgcnk9IjEzIiBmaWxsPSIjNTQzMzI1IiBvcGFjaXR5PSIuMTMiLz48ZyBzdHJva2U9IiM1MTJlMjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSI2Ij48cGF0aCBmaWxsPSIjZjZkNjk5IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0zMSAxODJRNTggMTYyIDc1IDExNFE4NCA4NyAxMTEgOTJRMTI3IDU3IDE1NSA3NFExNzcgNDUgMjAyIDczUTIzNSA1NSAyNDYgOTFRMjc5IDgzIDI4OSAxMjNRMzAzIDE2MSAzMzAgMTgzUTMxNCAyNTIgMTgwIDI1MlE0NiAyNTIgMzEgMTgyWiIvPjxwYXRoIGZpbGw9IiNmZmYxY2YiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTQwIDE4NlE5MiAxNzMgMTE3IDEyNlExODAgNzggMjQzIDEyNlEyNzEgMTcxIDMyMCAxODZRMjg0IDIzMCAxODAgMjMwUTc2IDIzMCA0MCAxODZaIi8+PHBhdGggZmlsbD0ibm9uZSIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTExIDkzTDEyMiAxMzJNMTU1IDc1TDE2MCAxMTVNMjAyIDc0TDE5NyAxMTVNMjQ3IDkyTDIzOCAxMzFNNzkgMTE2TDk2IDE1MU0yODQgMTE4TDI2NiAxNTEiLz48L2c+PC9zdmc+",
+        "artKey": "dumpling"
+      }
+    },
+    {
+      "id": "v_pear",
+      "word": "pear",
+      "zh": "水梨",
+      "pluralWord": "pears",
+      "preferencePhrase": "pears",
+      "identificationPhrase": "a pear",
+      "number": "singular",
+      "countable": true,
+      "categoryId": "fruit",
+      "enabled": true,
+      "pronunciationText": "pear",
+      "media": {
+        "type": "dataUrl",
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgMzYwIDMwMCI+PGVsbGlwc2UgY3g9IjE4MCIgY3k9IjI2MSIgcng9IjEyMCIgcnk9IjEzIiBmaWxsPSIjNTQzMzI1IiBvcGFjaXR5PSIuMTMiLz48ZyBzdHJva2U9IiM1MTJlMjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSI2Ij48cGF0aCBmaWxsPSIjOTY2MDM3IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xNzQgMTA0UTE2NCA1NiAxOTYgMjFMMjEwIDMwUTE4MSA2MiAxODkgMTA0WiIvPjxwYXRoIGZpbGw9IiM0Y2E4NWMiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTE4MSA4NVEyMDMgMTEgMjgyIDMwUTI1NSA5NiAxODEgODVaIi8+PHBhdGggZmlsbD0ibm9uZSIgZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMTgyIDg0TDI0NyA0NyIvPjxwYXRoIGZpbGw9IiNkN2RmNWUiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTE4MCA4M0MxMjQgNTAgMTEyIDExOSA4NCAxNTdDMjQgMjYwIDE3OCAyODIgMjU0IDI0M0MzMDcgMjEyIDI2OSAxNTYgMjQ5IDExOFEyMjIgNTcgMTgwIDgzWiIvPjxnIHN0cm9rZT0ibm9uZSI+PGVsbGlwc2UgZmlsbD0iI2Y5ZmJhNyIgY3g9IjEyMyIgY3k9IjE1NSIgcng9IjExIiByeT0iMjIiLz48ZWxsaXBzZSBmaWxsPSIjOWNhNzNmIiBjeD0iMjEwIiBjeT0iMjEwIiByeD0iMyIgcnk9IjMiLz48ZWxsaXBzZSBmaWxsPSIjOWNhNzNmIiBjeD0iMjI3IiBjeT0iMjAwIiByeD0iMyIgcnk9IjMiLz48ZWxsaXBzZSBmaWxsPSIjOWNhNzNmIiBjeD0iMjM3IiBjeT0iMjE3IiByeD0iMyIgcnk9IjMiLz48ZWxsaXBzZSBmaWxsPSIjOWNhNzNmIiBjeD0iMjE3IiBjeT0iMjI3IiByeD0iMyIgcnk9IjMiLz48L2c+PC9nPjwvc3ZnPg==",
+        "artKey": "pear"
+      }
+    },
+    {
+      "id": "v_peach",
+      "word": "peach",
+      "zh": "桃子",
+      "pluralWord": "peaches",
+      "preferencePhrase": "peaches",
+      "identificationPhrase": "a peach",
+      "number": "singular",
+      "countable": true,
+      "categoryId": "fruit",
+      "enabled": true,
+      "pronunciationText": "peach",
+      "media": {
+        "type": "dataUrl",
+        "src": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNjAiIGhlaWdodD0iMzAwIiB2aWV3Qm94PSIwIDAgMzYwIDMwMCI+PGVsbGlwc2UgY3g9IjE4MCIgY3k9IjI2MSIgcng9IjEyMCIgcnk9IjEzIiBmaWxsPSIjNTQzMzI1IiBvcGFjaXR5PSIuMTMiLz48ZyBzdHJva2U9IiM1MTJlMjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLXdpZHRoPSI2Ij48cGF0aCBmaWxsPSIjNGNhODVjIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xODEgODVRMjAzIDExIDI4MiAzMFEyNTUgOTYgMTgxIDg1WiIvPjxwYXRoIGZpbGw9Im5vbmUiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTE4MiA4NEwyNDcgNDciLz48cGF0aCBmaWxsPSIjOTI2MDM1IiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik0xODAgMTAzUTE3NyA2OSAxNTQgNDdMMTY0IDM5UTE4OSA1NSAxOTEgMTAxWiIvPjxwYXRoIGZpbGw9IiNmZjkyN2EiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTE4MSA5N0M4NiAyNCA2IDE4MiAxMzYgMjQxUTE2MSAyNTEgMTgwIDI2N1ExOTUgMjUzIDIyNiAyNDFDMzQ5IDE4MSAyNzQgMjQgMTgxIDk3WiIvPjxwYXRoIGZpbGw9Im5vbmUiIGZpbGwtcnVsZT0iZXZlbm9kZCIgZD0iTTE4MSA5N1EyMzIgMTM5IDE5NyAyMTQiLz48ZyBzdHJva2U9Im5vbmUiPjxlbGxpcHNlIGZpbGw9IiNmZmNmYWEiIGN4PSIxMTciIGN5PSIxMzAiIHJ4PSIxMyIgcnk9IjIxIi8+PC9nPjwvZz48L3N2Zz4=",
+        "artKey": "peach"
+      }
+    }
+  ]
+}
